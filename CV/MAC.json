@@ -261,6 +261,10 @@
     "preferences": {
       "preferredCompetences": [
         {
+          "name": "Python",
+          "type": "technology"
+        },
+        {
           "name": "Rust",
           "type": "technology"
         }
