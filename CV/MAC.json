@@ -115,6 +115,49 @@
             ]
           }
         ]
+      },
+      {
+        "organization": {
+          "name": "Dropaudioccs",
+          "image": {
+            "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/26/12/11/23bdee36-3487-461d-a786-d59922a07d8b_image_original-(1).jpg",
+            "alt": "image_original (1).jpg"
+          },
+          "URL": "https://dropaudioccs.com/"
+        },
+        "roles": [
+          {
+            "name": "Lead Software Engineer (own e-commerce product, part-time)",
+            "startDate": "2021-06-01",
+            "challenges": [
+              {
+                "description": "DropAudio CCS — Fundador y responsable de producto y tecnología Proyecto propio · dropaudioccs.com\n  \nDropAudio CCS es una tienda especialista en audio de alta fidelidad (IEMs KZ y periféricos audiófilos) que fundé y opero en Venezuela. Más que un e-commerce, es un proyecto donde llevé la marca de cero a operación real: producto, identidad, web, posicionamiento y logística.\n  \nLo que construí y gestiono:\n  \nWeb propia desarrollada en Nuxt 3 + Supabase, con catálogo, SEO técnico y optimización de rendimiento.\nSEO / GEO: auditorías, contenido especializado (guías y reviews) y estructura orientada a búsqueda local y por IA.\nBranding completo: identidad visual, manual de marca, paleta y sistema de contenido para redes.\nOperación real: logística de última milla propia, atención por WhatsApp Business y catálogo activo.\n  \nEl proyecto demuestra mi capacidad de ejecutar un negocio digital de punta a punta: desde escribir el código hasta cerrar la venta y entregar el producto"
+              }
+            ],
+            "competences": [
+              {
+                "name": "Docker",
+                "type": "technology"
+              },
+              {
+                "name": "Git",
+                "type": "technology"
+              },
+              {
+                "name": "Nuxt.js",
+                "type": "technology"
+              },
+              {
+                "name": "PostgreSQL",
+                "type": "technology"
+              },
+              {
+                "name": "Vercel",
+                "type": "technology"
+              }
+            ]
+          }
+        ]
       }
     ],
     "projects": [
