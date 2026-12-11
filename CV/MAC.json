@@ -1,0 +1,314 @@
+{
+  "$schema": "https://raw.githubusercontent.com/getmanfred/mac/v0.5/schema/schema.json",
+  "settings": {
+    "language": "ES",
+    "MACVersion": "0.5"
+  },
+  "aboutMe": {
+    "profile": {
+      "name": "Daniel Alejandro",
+      "surnames": "Silva Rojas",
+      "title": "Senior Backend Engineer | Full-Stack | Node.js · TypeScript · Python · Rust | Real-Time Systems · AWS · PostgreSQL",
+      "description": "Ingeniero Backend Senior con más de 5 años de experiencia en el desarrollo y la operación de sistemas en producción de principio a fin. Diseño servicios basados ​​en eventos y de baja latencia (WebSockets, REST, gRPC) utilizando Node.js/TypeScript, Python y Rust; modelo datos en PostgreSQL y MySQL; y realizo despliegues en AWS mediante Docker y flujos de CI/CD. También desarrollo el frontend cuando el equipo lo requiere (Vue 3, Nuxt 3, React).\n\nExperiencia destacada:\n\n• Ea2technology (Canadá, remoto, 2021–2026): sustituí el sondeo (polling) HTTP por una arquitectura WebSocket full-duplex, lo que redujo la latencia del panel de control de 200–500 ms a 1–10 ms y disminuyó el uso de ancho de banda hasta en un 95 %. Desarrollé una plataforma de «gemelos digitales» (Digital Twin) industrial para la telemetría en refinerías, lideré la migración de sistemas monolíticos heredados a microservicios en AWS y construí una plataforma con enfoque *offline-first* (prioridad al funcionamiento sin conexión) y sincronización bidireccional con la nube.\n\n• VIAAC (contrato, 2023–2025): desarrollé servicios con NestJS y Docker, implementando flujos de CI/CD mediante GitLab CI, GitHub Actions y AWS CodePipeline. Realicé auditorías de rendimiento que permitieron reducir el tiempo de procesamiento de nubes de puntos de 12–14 horas a 5 horas, y optimizar la navegación de datos de ~1 s a 15–20 ms.\n\n• DropAudio CCS: desarrollé y gestioné una plataforma de comercio electrónico en producción (Nuxt 3, Node.js, PostgreSQL con RLS, Supabase, Vercel) que incluye un sistema de pago multidivisa y cuenta con más de 120 reseñas verificadas.\n\nStack tecnológico: Node.js · TypeScript · NestJS · Express · Python · FastAPI · Rust · C++ · PostgreSQL · MySQL · Redis · AWS · Docker · GitHub Actions · Microservicios · Arquitectura basada en eventos · WebSockets · Vue 3 · Nuxt 3 · React js\n\n\n\nLicenciado en Informática (Universidad del Zulia). Nivel de inglés B2; cinco años de experiencia trabajando diariamente con un equipo basado en Canadá.\n\n\n\nAbierto a oportunidades a tiempo completo en modalidad remota (backend, full-stack o plataforma) en EE. UU., Canadá, Europa y Latinoamérica. Disponibilidad inmediata. Disponible para contratación como trabajador independiente (formulario W-8BEN) o a través de una entidad empleadora (Employer of Record), como Deel.\n\n\ndsrglrm@gmail.com · danielsilvarojas.dev · github.com/Dan178A",
+      "avatar": {
+        "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/26/12/10/c940776c-e340-465e-bac9-ffbcbf7e6f89_1699966173589.jpg",
+        "alt": "1699966173589.jpg"
+      },
+      "location": {
+        "notes": "Autocompleted using Google Maps API (id: ChIJAdjLNstTKIwR003VfFjyoNw)",
+        "country": "Venezuela"
+      }
+    },
+    "relevantLinks": [
+      {
+        "type": "linkedin",
+        "URL": "https://www.linkedin.com/in/daniel-alejandro-silva-rojas/"
+      },
+      {
+        "type": "github",
+        "URL": "https://github.com/Dan178A"
+      },
+      {
+        "type": "stackoverflow",
+        "URL": "https://stackoverflow.com/users/18373780/laito?tab=profile"
+      },
+      {
+        "type": "other",
+        "URL": "https://danielsilvarojas.dev/"
+      }
+    ]
+  },
+  "experience": {
+    "projects": [
+      {
+        "details": {
+          "name": "Reel Studio",
+          "description": "From phone footage to a finished CapCut draft, with AI running on my own machine.\n\nI record. The app transcribes the audio, looks at every take, decides which ones are usable, writes the script and assembles a 1080×1920 draft in CapCut — ready to export.\n\nA reel that took me ~2 hours to cut by hand now takes ~15 minutes, and most of that is unattended.",
+          "URL": "https://github.com/Dan178A/dropaudio-reel-studio",
+          "image": {
+            "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/26/12/11/319612df-501e-482b-8158-9a1821d584b0_poster.png",
+            "alt": "poster.png"
+          }
+        },
+        "type": "openSource",
+        "roles": [
+          {
+            "name": "Developer",
+            "startDate": "2026-08-01",
+            "competences": [
+              {
+                "name": "MCP",
+                "type": "technology"
+              },
+              {
+                "name": "Ollama",
+                "type": "technology"
+              },
+              {
+                "name": "Python",
+                "type": "technology"
+              },
+              {
+                "name": "Rust",
+                "type": "technology"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "details": {
+          "name": "Full Engineering Portfolio — Case Studies & Impact Metrics",
+          "description": "A curated portfolio showcasing production systems across real-time architecture, computer vision, and full-stack web development — with measurable results, technical case studies, and links to live projects and repositories.",
+          "URL": "https://www.danielsilvarojas.dev/",
+          "image": {
+            "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/26/12/11/7e3749eb-eac6-45bb-a973-a3f9a89f9ea5_captura-de-pantalla-.png",
+            "alt": "Captura de pantalla 2026-12-10 201122.png"
+          }
+        },
+        "type": "sideProject",
+        "roles": [
+          {
+            "name": "Developer",
+            "startDate": "2025-01-01",
+            "competences": [
+              {
+                "name": "Nuxt.js",
+                "type": "technology"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "details": {
+          "name": "DropAudio CCS — Full E-Commerce Platform Built From Scratch",
+          "description": "Designed and launched a complete e-commerce platform end-to-end: public storefront + admin panel, built with Nuxt 3 and Supabase/PostgreSQL (with RLS). Implemented a custom multi-currency checkout (USDT, Zinli, Pago Móvil) with live exchange rates, an interactive 3-step product recommender, and a technical comparison tool. Deployed on Vercel with automated Web Push via pg_cron. This is a live, real store — not a demo — with 200+ verified customer reviews and real transactions processed daily.",
+          "URL": "https://dropaudioccs.com/",
+          "image": {
+            "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/26/12/11/4833bcef-03f1-4a3c-924c-a2b30d9851a0_image_original-(1).jpg",
+            "alt": "image_original (1).jpg"
+          }
+        },
+        "type": "sideProject",
+        "roles": [
+          {
+            "name": "Developer",
+            "startDate": "2024-06-01",
+            "competences": [
+              {
+                "name": "Nuxt.js",
+                "type": "technology"
+              },
+              {
+                "name": "PostgreSQL",
+                "type": "technology"
+              },
+              {
+                "name": "Vercel",
+                "type": "technology"
+              },
+              {
+                "name": "Vue",
+                "type": "technology"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "details": {
+          "name": "Video Stabilization Engine — Optical Flow & Deep Learning",
+          "description": "uilt a high-performance video stabilization system for maritime/oil industry footage, combining classical optical flow with FlowNet-based deep learning models for global motion estimation. This system was awarded the maximum grade (20/20) and a Publication Mention by the academic evaluation committee for successfully deploying cutting-edge ML architectures on hybrid platforms. Originated from graduate thesis research, later applied in production consulting work for maritime clients.",
+          "URL": "https://github.com/Dan178A/System_Stabilitation_Interpolation",
+          "image": {
+            "link": "https://media-asgard.s3.eu-west-1.amazonaws.com/26/12/11/0b23c2b2-e713-4753-afc2-80884610aaa0_interfaz.png",
+            "alt": "interfaz.png"
+          }
+        },
+        "type": "openSource",
+        "roles": [
+          {
+            "name": "Developer",
+            "startDate": "2024-04-01",
+            "competences": [
+              {
+                "name": "Numpy",
+                "type": "technology"
+              },
+              {
+                "name": "Python",
+                "type": "technology"
+              },
+              {
+                "name": "Rust",
+                "type": "technology"
+              },
+              {
+                "name": "TensorFlow",
+                "type": "technology"
+              }
+            ],
+            "finishDate": "2025-04-01"
+          }
+        ]
+      }
+    ]
+  },
+  "knowledge": {
+    "languages": [
+      {
+        "name": "EN",
+        "fullName": "Inglés",
+        "level": "Professional working proficiency"
+      },
+      {
+        "name": "ES",
+        "fullName": "Español",
+        "level": "Native or bilingual proficiency"
+      }
+    ],
+    "hardSkills": [
+      {
+        "skill": {
+          "name": "AWS",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Python",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "React",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Rust",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
+          "name": "Vue",
+          "type": "technology"
+        }
+      }
+    ],
+    "softSkills": [
+      {
+        "skill": {
+          "name": "Aprendizaje Continuo",
+          "type": "practice"
+        }
+      },
+      {
+        "skill": {
+          "name": "Pensamiento analítico",
+          "type": "practice"
+        }
+      },
+      {
+        "skill": {
+          "name": "Pensamiento creativo",
+          "type": "practice"
+        }
+      }
+    ]
+  },
+  "careerPreferences": {
+    "contact": {
+      "publicProfiles": [
+        {
+          "URL": "https://www.linkedin.com/in/daniel-alejandro-silva-rojas/",
+          "type": "linkedin"
+        },
+        {
+          "URL": "https://stackoverflow.com/users/18373780/laito?tab=profile",
+          "type": "stackoverflow"
+        },
+        {
+          "URL": "https://github.com/Dan178A",
+          "type": "github"
+        }
+      ]
+    },
+    "preferences": {
+      "preferredRoles": [
+        "Backend Developer",
+        "Data Engineer",
+        "Full-stack Developer"
+      ]
+    },
+    "status": "searchingActively",
+    "requirements": {
+      "contractTypes": [
+        "permanent",
+        "freelance"
+      ]
+    }
+  },
+  "manfredSpecificData": {
+    "mainStackTechs": [
+      {
+        "name": "AWS",
+        "type": "technology"
+      },
+      {
+        "name": "Python",
+        "type": "technology"
+      },
+      {
+        "name": "React",
+        "type": "technology"
+      },
+      {
+        "name": "Rust",
+        "type": "technology"
+      },
+      {
+        "name": "Vue",
+        "type": "technology"
+      }
+    ],
+    "projects": [
+      {
+        "name": "DropAudio CCS — Full E-Commerce Platform Built From Scratch"
+      },
+      {
+        "name": "Full Engineering Portfolio — Case Studies & Impact Metrics"
+      },
+      {
+        "name": "Reel Studio"
+      },
+      {
+        "name": "Video Stabilization Engine — Optical Flow & Deep Learning"
+      }
+    ]
+  }
+}
