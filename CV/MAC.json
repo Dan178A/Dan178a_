@@ -261,6 +261,10 @@
     "preferences": {
       "preferredCompetences": [
         {
+          "name": "JavaScript",
+          "type": "technology"
+        },
+        {
           "name": "MCP",
           "type": "technology"
         },
