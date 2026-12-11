@@ -42,6 +42,23 @@
     "jobs": [
       {
         "organization": {
+          "name": "Vessel"
+        },
+        "roles": [
+          {
+            "name": "Senior Software Engineer (Contract)",
+            "startDate": "2023-01-01",
+            "finishDate": "2025-07-01",
+            "challenges": [
+              {
+                "description": "Specializing in algorithmic optimization, scientific computing, and building low-latency communication infrastructures for businesses facing severe computational bottlenecks.\n \n• Computer Vision & Scientific Computing: Developed high-performance video stabilization engines utilizing advanced optical flow algorithms and mathematical matrix interpolation. Leveraged Python, NumPy, SciPy, and OpenCV to process dense matrices and compute Euclidean transformations for trajectory smoothing.\n • AI & Deep Learning Integration: Implemented Global Motion Estimates utilizing FlowNet (Deep Distilled architectures) to correct highly unsteady video footage, demonstrating deep expertise in bridging traditional mathematics with modern machine learning frameworks.\n • Real-Time Network Architectures: Designed and deployed highly efficient TCP Socket and WebSocket communication systems and custom file-sharing protocols, optimizing server-client data transmission for continuous, high-frequency environments.\n • Time-Series & Signal Processing: Built automated pipelines to detect cyclical patterns and key inflection points in industrial sensor data, using Python, Polars, and SciPy, with CLI-configurable parameters and exploratory ports to Rust for performance-critical paths.\n • Tech Stack Audits: Consult with clients to identify memory leaks, concurrency issues, and latency bottlenecks, providing refactoring roadmaps utilizing Rust, C++, and optimized Python (PyO3)."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "organization": {
           "name": "Ea2technology"
         },
         "roles": [
