@@ -269,6 +269,10 @@
           "type": "technology"
         },
         {
+          "name": "Matlab",
+          "type": "technology"
+        },
+        {
           "name": "Python",
           "type": "technology"
         },
@@ -278,6 +282,10 @@
         },
         {
           "name": "Rust",
+          "type": "technology"
+        },
+        {
+          "name": "TypeScript",
           "type": "technology"
         }
       ],
