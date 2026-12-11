@@ -39,6 +39,67 @@
     ]
   },
   "experience": {
+    "jobs": [
+      {
+        "organization": {
+          "name": "Ea2technology"
+        },
+        "roles": [
+          {
+            "name": "Lead Performance & Systems Engineer",
+            "startDate": "2021-07-01",
+            "finishDate": "2026-09-01",
+            "challenges": [
+              {
+                "description": "Leading the architecture and performance optimization of industrial telematics systems, specializing in real-time data streaming and complex cloud infrastructures.\n\n• Architected and deployed an industrial Digital Twin telemetry system for real-time structural monitoring, processing high-frequency sensor data to predict and prevent critical failures. \n• Engineered low-latency, full-duplex WebSocket architectures for dynamic dashboards. Replaced traditional HTTP polling, reducing latency from 200-500ms down to 1-10ms and decreasing bandwidth overhead by up to 95% for real-time visualization. \n• Designed a desktop application for coordinated remote control of industrial IoT hardware across networked machines, built for zero-supervision field operation under unreliable network conditions. \n• Built an offline-first ecosystem with bidirectional cloud sync, enabling 100%-offline operation in the field with automatic reconciliation once connectivity is restored. \n• Integrated an AI-based audio transcription and synthesis pipeline into the platform. \n• Directed the migration of legacy monolithic systems into cloud-native microservices on AWS, optimizing computationally intensive data pipelines using C++ and Rust to ensure memory safety and maximum concurrency under heavy loads. \n• Developed interactive 3D data visualization for engineering dashboards. \n• Led the end-to-end UI/UX technical design in Figma, bridging the gap between low-level system performance and intuitive operator interfaces."
+              }
+            ],
+            "competences": [
+              {
+                "name": "AWS",
+                "type": "technology"
+              },
+              {
+                "name": "Docker",
+                "type": "technology"
+              },
+              {
+                "name": "Git",
+                "type": "technology"
+              },
+              {
+                "name": "JavaScript",
+                "type": "technology"
+              },
+              {
+                "name": "NodeJS",
+                "type": "technology"
+              },
+              {
+                "name": "Python",
+                "type": "technology"
+              },
+              {
+                "name": "React",
+                "type": "technology"
+              },
+              {
+                "name": "Rust",
+                "type": "technology"
+              },
+              {
+                "name": "TypeScript",
+                "type": "technology"
+              },
+              {
+                "name": "WebSockets",
+                "type": "technology"
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "projects": [
       {
         "details": {
